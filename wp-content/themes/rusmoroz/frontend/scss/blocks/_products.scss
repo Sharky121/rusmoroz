@@ -1,0 +1,40 @@
+@use "../abstract" as var;
+
+.products__list {
+  @extend %list-reset;
+}
+
+.products__item {
+  margin-bottom: 30px;
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+}
+
+@include var.mobile-size {
+
+  .products__list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    align-items: end;
+  }
+
+  .products__item {
+    margin-bottom: 0;
+  }
+
+  .products__list--category {
+    align-items: stretch;
+  }
+}
+
+@include var.tablet-size {
+
+  .products__list {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 30px;
+  }
+}

@@ -1,0 +1,21 @@
+@use "../abstract" as var;
+
+.product-page__products {
+  max-width: 320px;
+  margin: 0 auto;
+}
+
+@include var.mobile-size {
+
+  .product-page__products {
+    max-width: 100%;
+  }
+}
+
+@include var.desktop-size {
+
+  .product-page__container {
+    width: auto;
+    max-width: 100%;
+  }
+}

@@ -1,0 +1,34 @@
+@use "../abstract" as var;
+
+.about__container {
+  padding: 15px 0;
+}
+
+.about__title {
+  margin-bottom: 15px;
+
+  font-size: 18px;
+  line-height: 1.12;
+}
+
+.about__text:last-of-type {
+  margin-bottom: 0;
+}
+
+@include var.tablet-size {
+
+  .about__title {
+    font-size: 24px;
+  }
+
+  .about__container {
+    padding: 30px 0;
+  }
+}
+
+@include var.desktop-size {
+
+  .about__title {
+    font-size: 32px;
+  }
+}

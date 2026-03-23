@@ -1,0 +1,33 @@
+@use "../../abstract" as var;
+
+.page-header {
+  @extend %box-shadow;
+}
+
+.page-header__container {
+  padding-left: 0;
+}
+
+@include var.tablet-size {
+
+  .page-header__container {
+    height: 100%;
+    padding-left: 15px;
+  }
+
+  .page-header__site-nav {
+    height: 100%;
+  }
+}
+
+@include var.desktop-size {
+
+  .page-header {
+
+  }
+
+  .page-header__container {
+    height: 65px;
+    padding-left: 20px;
+  }
+}

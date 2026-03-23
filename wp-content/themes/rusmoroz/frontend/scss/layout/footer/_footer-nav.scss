@@ -1,0 +1,9 @@
+@use '../../abstract' as var;
+
+.footer-nav__item {
+  margin-bottom: 2px;
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+}

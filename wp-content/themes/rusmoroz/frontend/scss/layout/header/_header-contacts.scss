@@ -1,0 +1,43 @@
+@use "../../abstract" as var;
+
+.header-contacts__phone {
+  display: block;
+
+  font-size: 20px;
+  line-height: 1;
+  color: var.$brand-danger;
+
+  b {
+    font-weight: 700;
+    color: var.$brand-danger;
+  }
+
+  span {
+    color: var.$brand-black;
+    display: none;
+  }
+}
+
+.header-contacts__address {
+  display: none;
+
+  color: var.$brand-black;
+}
+
+@include var.tablet-size {
+
+  .header-contacts {
+
+    svg {
+      display: none;
+    }
+
+    span {
+      display: block;
+    }
+  }
+
+  .header-contacts__address {
+    display: block;
+  }
+}

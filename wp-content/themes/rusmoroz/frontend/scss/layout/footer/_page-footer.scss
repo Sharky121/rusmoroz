@@ -1,0 +1,61 @@
+@use '../../abstract' as var;
+
+.page-footer {
+  background-color: rgba(var.$brand-secondary, 0.1);
+
+  p {
+    margin-bottom: 0;
+  }
+
+  a {
+    color: var.$brand-black;
+  }
+}
+
+.page-footer__container {
+  padding-top: 20px;
+  padding-bottom: 20px;
+
+  div {
+    margin-bottom: 15px;
+
+    &:last-of-type {
+      margin-bottom: 0;
+    }
+  }
+}
+
+.page-footer__copyright {
+  margin-top: 20px;
+}
+
+@include var.tablet-size {
+
+  .page-footer__container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: auto auto auto;
+    align-items: start;
+    gap: 5px 25px;
+
+    div {
+      margin-bottom: 0;
+    }
+  }
+
+  .page-footer__nav {
+    grid-row: 1/3;
+  }
+
+  .page-footer__copyright {
+    grid-column: 1/4;
+    padding-top: 15px;
+  }
+}
+
+@include var.desktop-size {
+
+  .page-footer__container {
+    column-gap: 15px;
+  }
+}

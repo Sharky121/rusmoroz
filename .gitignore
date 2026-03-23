@@ -1,0 +1,20 @@
+# Секреты и генерируемое
+wp-config.php
+wp-content/cache/
+wp-content/upgrade/
+node_modules/
+
+# Мусорные загрузки (не ядро сайта)
+c62fb146/
+
+# Подозрительные вложенные .htaccess в корневом images/ (если снова появятся)
+images/**/.htaccess
+
+# Типичные бэкдоры в uploads
+wp-content/uploads/**/cache.php
+
+# IDE / ОС
+.DS_Store
+.idea/
+*.swp
+*~

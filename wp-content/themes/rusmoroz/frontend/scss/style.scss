@@ -1,0 +1,36 @@
+@use "~normalize.css/normalize";
+
+@use "fonts";
+@use "base";
+
+@use "helpers";
+@use "layout";
+
+// BLOCKS
+@use "blocks/btn";
+@use "blocks/products-nav";
+@use "blocks/welcome-screen";
+@use "blocks/partners";
+@use "blocks/product-page";
+@use "blocks/product";
+@use "blocks/products";
+@use "blocks/product-head";
+@use "blocks/page-head";
+@use "blocks/about";
+@use "blocks/map";
+@use "blocks/raw-content";
+
+.swiper {
+  width: 100%;
+  height: 100%;
+}
+
+.swiper-slide {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+  font-size: 18px;
+  background: #fff;
+}

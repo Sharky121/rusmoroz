@@ -1,0 +1,103 @@
+@use "../abstract" as var;
+
+.page__container {
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+.page__product-aside {
+  display: none;
+}
+
+.page__backlink {
+  position: relative;
+
+  display: inline-block;
+  margin-bottom: 15px;
+  padding-left: 20px;
+
+  vertical-align: middle;
+  text-transform: uppercase;
+  font-size: 12px;
+  color: var.$brand-secondary;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  &::before {
+    content: "";
+
+    position: absolute;
+    left: 0;
+    top: 50%;
+
+    display: block;
+    width: 18px;
+    height: 18px;
+    margin-top: -8px;
+
+    background-image: url('../images/left-arrow.svg');
+    background-size: cover;
+    transition: transform 0.3s ease-in-out;
+  }
+}
+
+.page__backlink:hover {
+
+  &::before {
+    transform: translateX(-4px);
+  }
+}
+
+.page__head {
+  margin-bottom: 15px;
+}
+
+@include var.desktop-size {
+
+  .page__container {
+    flex: 1;
+  }
+
+  .page__product-aside {
+    display: block;
+  }
+
+  .page__container {
+    display: grid;
+    grid-template-columns:
+    [full-start] 1fr
+    [container-start aside-start] 280px
+    [aside-end main-start] calc(1280px - 280px)
+    [container-end main-end] 1fr
+    [full-end];
+    padding-top: 30px;
+    padding-bottom: 30px;
+  }
+
+  .page__partners {
+    grid-column: container;
+  }
+
+  .page__main {
+    grid-column: main;
+    padding: 0 20px;
+  }
+
+  .page__product-aside {
+    grid-column: aside;
+  }
+
+  .page__about {
+    grid-row: 2;
+    grid-column: full;
+  }
+
+  .page__raw-content {
+    margin-top: 25px;
+  }
+
+  .page__head {
+    margin-bottom: 30px;
+  }
+}

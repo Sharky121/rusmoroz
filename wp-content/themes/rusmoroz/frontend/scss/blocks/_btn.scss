@@ -1,0 +1,32 @@
+@use "../abstract" as var;
+
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+
+  font-weight: 500;
+  vertical-align: middle;
+  line-height: 1;
+
+  border-radius: 10px;
+  border: 1px solid transparent;
+
+  &:hover,
+  &:active {
+    opacity: 1;
+  }
+}
+
+.btn--primary {
+  color: var.$brand-white;
+
+  background-color: var.$brand-danger;
+  border: 1px solid var.$brand-danger;
+
+  &:hover,
+  &:active {
+    color: var.$brand-danger;
+
+    background-color: transparent;
+  }
+}
